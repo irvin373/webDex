@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BATT.SYS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323:wght@400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="console">
+    <div class="brand">BATT·SYS v1.0</div>
+    <div class="led-row">
+      <div class="led" id="led"></div>
+    </div>
+
+    <div class="screen-bezel">
+      <div class="screen" id="screen">
+        <div class="sys-label">// STATUS</div>
+        <div class="divider"></div>
+        <img width="250px" src="BatteryIcon.png" alt="" id="pokemonIcon" class="hidden" />
+        <div class="percent-row">
+          <span class="percent-num" id="pct">--</span>
+          <span class="percent-sym">%</span>
+        </div>
+        <div class="bar-wrap">
+          <div class="bar-label">
+            <span>PWR</span>
+            <span id="bar-pct">--%</span>
+          </div>
+          <div class="pixel-bar" id="pixel-bar"></div>
+        </div>
+        <div class="status-row" id="status-text">READING...</div>
+        <div class="time-row" id="time-text"></div>
+      </div>
+    </div>
+
+    <div class="mid-btns">
+      <div class="mini-btn" data-label="SELECT"></div>
+      <div class="mini-btn" data-label="START"></div>
+    </div>
+
+    <div class="controls">
+      <div class="dpad">
+        <div class="dpad-btn cross"></div>
+        <div class="dpad-btn"></div>
+        <div class="dpad-btn cross"></div>
+        <div class="dpad-btn"></div>
+        <div class="dpad-btn center"></div>
+        <div class="dpad-btn"></div>
+        <div class="dpad-btn cross"></div>
+        <div class="dpad-btn"></div>
+        <div class="dpad-btn cross"></div>
+      </div>
+
+      <div class="speaker">
+        <div class="speaker-row">
+          <div class="dot"></div><div class="dot"></div><div class="dot"></div>
+        </div>
+        <div class="speaker-row">
+          <div class="dot"></div><div class="dot"></div><div class="dot"></div>
+        </div>
+        <div class="speaker-row">
+          <div class="dot"></div><div class="dot"></div><div class="dot"></div>
+        </div>
+      </div>
+
+      <div class="action-btns">
+        <div class="action-btn"></div>
+        <div class="action-btn"></div>
+        <div class="action-btn"></div>
+        <div class="action-btn"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
