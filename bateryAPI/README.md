@@ -32,3 +32,20 @@ Web-Dex (styled internally as **BATT·SYS v1.0**) is a retro, Pokedex/Gameboy-in
 | Opera | ✅ Supported |
 | Firefox | ❌ Not Supported |
 | Safari | ❌ Not Supported |
+
+## ScreenShots
+
+> Full Battery
+![Full Battery](./imgs/0.png)
+
+> High Battery
+![High Battery](./imgs/1.png)
+
+> Medium Battery
+![Medium Battery](./imgs/2.png)
+
+> Low Battery
+![Low Battery](./imgs/3.png)
+
+> Charging Battery
+![Charging Battery](./imgs/4.png)
