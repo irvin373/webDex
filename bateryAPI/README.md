@@ -36,16 +36,16 @@ Web-Dex (styled internally as **BATT·SYS v1.0**) is a retro, Pokedex/Gameboy-in
 ## ScreenShots
 
 > Full Battery
-![Full Battery](./imgs/0.png)
+<img src="./imgs/0.png" alt="Full Battery" width="300" />
 
 > High Battery
-![High Battery](./imgs/1.png)
+<img src="./imgs/1.png" alt="High Battery" width="300" />
 
 > Medium Battery
-![Medium Battery](./imgs/2.png)
+<img src="./imgs/2.png" alt="Medium Battery" width="300" />
 
 > Low Battery
-![Low Battery](./imgs/3.png)
+<img src="./imgs/3.png" alt="Low Battery" width="300" />
 
 > Charging Battery
-![Charging Battery](./imgs/4.png)
+<img src="./imgs/4.png" alt="Charging Battery" width="300" />
